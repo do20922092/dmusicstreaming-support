@@ -1,6 +1,6 @@
 # DMusicStreaming Support
 
-[Privacy Policy](PRIVACY.md) · [Request support](https://github.com/do20922092/dmusicstreaming-support/issues/new)
+[Privacy Policy](PRIVACY.md) · [do20922092@gmail.com](mailto:do20922092@gmail.com)
 
 ## A station won’t play
 
@@ -16,4 +16,6 @@ Some stations don’t broadcast song information. Artwork and Apple Music matche
 
 ## Contact support
 
-[Open a GitHub issue](https://github.com/do20922092/dmusicstreaming-support/issues/new) with your device model, OS version, app version and steps to reproduce the problem. Include the station name if relevant. A GitHub account is required. Issues are public. Leave out personal information, private stream URLs, passwords and backup files.
+Email [do20922092@gmail.com](mailto:do20922092@gmail.com) with your device model, OS version, app version and steps to reproduce the problem. Include the station name if relevant.
+
+You can also [open a public GitHub issue](https://github.com/do20922092/dmusicstreaming-support/issues/new) with a GitHub account. Leave out personal information, private stream URLs, passwords and backup files.

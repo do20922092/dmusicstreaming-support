@@ -24,4 +24,4 @@ Station links can include the station name and stream URL. Keep exported backups
 
 ## Questions
 
-[Contact support on GitHub](https://github.com/do20922092/dmusicstreaming-support/issues/new). Posts are public and subject to GitHub’s privacy policy. Do not include personal information or private stream addresses.
+For privacy questions or requests, email [do20922092@gmail.com](mailto:do20922092@gmail.com).
