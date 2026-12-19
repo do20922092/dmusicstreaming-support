@@ -16,7 +16,7 @@ The app sends station search filters to Radio Browser. When you allow location a
 
 ## Streaming and artwork
 
-Your device connects directly to station servers and their streaming providers for audio and track information. The app sends song information to MusicBrainz and requests artwork from Cover Art Archive. Network services receive your IP address and request details and may log them under their own policies.
+Your device connects directly to station servers and their streaming providers for audio and track information. Station logos may load from external image servers. Track artwork may be included in the audio stream. Network services receive your IP address and request details and may log them under their own policies.
 
 ## Apple Music
 
@@ -24,8 +24,8 @@ With your permission, the app uses Apple Music to search for tracks, display you
 
 ## Sharing and deletion
 
-Station links can include the station name and stream URL. Keep exported backups and private stream addresses secure. Deleting the app removes its local app data. Copies you exported, shared or backed up must be managed separately.
+Station links can include the station name and stream URL. Keep exported backups and private stream addresses secure. Local preferences and saved stations remain until changed or removed. The app keeps up to eight recent stations. Deleting the app removes its local app data. Copies you exported, shared or backed up must be managed separately.
 
 ## Questions
 
-For privacy questions or requests, email [do20922092@gmail.com](mailto:do20922092@gmail.com).
+For privacy questions or requests to delete support correspondence, email [do20922092@gmail.com](mailto:do20922092@gmail.com).
