@@ -2,6 +2,10 @@
 
 [Privacy Policy](PRIVACY.md) · [do20922092@gmail.com](mailto:do20922092@gmail.com)
 
+## Price and advertising
+
+DMusicStreaming is a one-time US$0.99 purchase in the U.S. App Store. DMusicStreaming does not show ads or track you across apps or websites. Radio stations control their broadcasts and may include commercials.
+
 ## A station won’t play
 
 Try another station to check your connection. If only one station fails, its stream may be offline or its address may have changed. For a custom station, use the direct audio stream URL instead of the station’s website.

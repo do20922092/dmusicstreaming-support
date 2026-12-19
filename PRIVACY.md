@@ -2,6 +2,10 @@
 
 Effective December 18, 2026
 
+## Advertising and tracking
+
+DMusicStreaming does not show ads or track you across apps or websites. Radio stations control their broadcasts and may include commercials.
+
 ## Saved data
 
 DMusicStreaming stores favorites, recent stations, custom stations, collections and preferences on your device. It shares station names and URLs, playback status, track information and selected favorites with its widget on the same device. Widget information may be visible to others who can see your screen.
